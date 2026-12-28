@@ -146,7 +146,11 @@ async function init() {
     loadJSON("content/products.json", FALLBACK_PRODUCTS)
   ]);
   state.site = site;
-  state.products = Array.isArray(products) ? products : [];
+  state.products = Array.isArray(products)
+    ? products
+    : Array.isArray(products && products.products)
+      ? products.products
+      : [];
   applySite(site);
   renderProducts(state.products);
 }
