@@ -1,0 +1,113 @@
+{
+  "intro": "Our factory's classic polyethylene pet waste bags deliver dependable tear resistance, leak protection and sharp multi-color print at the most competitive unit cost. Ideal for private label programs, retail multipacks and high-volume orders.",
+  "quickFacts": [
+    [
+      "Material",
+      "HDPE / LDPE"
+    ],
+    [
+      "Typical Size",
+      "9 × 13 in (23 × 33 cm)"
+    ],
+    [
+      "Thickness",
+      "12–25 µm"
+    ],
+    [
+      "Use",
+      "Private label & bulk programs"
+    ]
+  ],
+  "specs": [
+    [
+      "Material",
+      "Virgin or recycled-content HDPE / LDPE"
+    ],
+    [
+      "Bag Size",
+      "9 × 13 in (23 × 33 cm) standard; custom sizes available"
+    ],
+    [
+      "Thickness",
+      "12–25 µm, customized to your retail positioning"
+    ],
+    [
+      "Bags per Roll",
+      "15 / 20 / 30 bags per roll, or custom count"
+    ],
+    [
+      "Roll Type",
+      "Core (1.5 in) or coreless; easy-tear perforation"
+    ],
+    [
+      "Printing",
+      "Up to 4 colors, custom logo and full artwork"
+    ],
+    [
+      "Color & Scent",
+      "Black, green, white or Pantone custom; unscented / scented"
+    ],
+    [
+      "Packaging",
+      "Poly sleeve, window box, flip box, gift carton, bulk master carton"
+    ],
+    [
+      "MOQ & Samples",
+      "Factory samples available; high-volume pricing on request"
+    ]
+  ],
+  "customOptions": [
+    "Custom dimensions and gauge for your target price point",
+    "Up to 4-color logo and retail artwork printing",
+    "Custom colors including black, green and Pantone matches",
+    "Core or coreless rolls, custom bag count per roll",
+    "Window box, flip box, multipack sleeve or bulk carton"
+  ],
+  "faq": [
+    [
+      "Are PE bags compostable?",
+      "No. Conventional PE bags are not compostable. If your market requires compostability claims or certifications, please choose our certified compostable line."
+    ],
+    [
+      "What makes PE bags a good choice?",
+      "They offer the strongest leak protection, sharpest print quality and lowest unit cost — ideal for high-volume private label and value retail programs."
+    ],
+    [
+      "Can you produce unscented and scented versions?",
+      "Yes. Both unscented and scented (lavender, citrus) options are available."
+    ],
+    [
+      "Do you offer samples?",
+      "Yes. We can send factory samples so you can test thickness, tear resistance and print quality before bulk production."
+    ]
+  ],
+  "related": [
+    {
+      "slug": "biodegradable-poop-bags",
+      "name": "Biodegradable Dog Poop Bags",
+      "category": "Biodegradable",
+      "shortDesc": "Plant-based compostable bags made in our factory with OK compost HOME and DIN CERTCO certification. Leak-proof, custom printed, available on rolls or in retail boxes.",
+      "image": "assets/images/bag-compostable-rolls.jpg",
+      "badge": "Certified Compostable",
+      "featured": true
+    },
+    {
+      "slug": "bag-dispenser",
+      "name": "Portable Bag Dispenser",
+      "category": "Dispensers",
+      "shortDesc": "Capsule-shaped bag dispenser with a solid closed top, matching lanyard and visible stock window. Eight stock colors, custom logo and combo packaging.",
+      "image": "assets/images/dispenser-colors.jpg",
+      "badge": "8 Stock Colors",
+      "featured": true
+    },
+    {
+      "slug": "epi-poop-bags",
+      "name": "EPI Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "HDPE/LDPE bags with EPI additive produced on our standard film lines. An economical custom-printed option for cost-sensitive programs.",
+      "image": "assets/images/bag-epi-colorrolls.jpg",
+      "badge": "",
+      "featured": true
+    }
+  ]
+}

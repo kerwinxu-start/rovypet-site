@@ -1,0 +1,109 @@
+{
+  "intro": "Manufactured in our factory on standard HDPE/LDPE film lines with an EPI additive, these bags offer a budget-friendly custom-printed option with controlled degradation behavior. Available in custom sizes, colors, printing and retail packaging for customers worldwide.",
+  "quickFacts": [
+    [
+      "Material",
+      "HDPE / LDPE + EPI additive"
+    ],
+    [
+      "Typical Size",
+      "9 × 13 in (23 × 33 cm)"
+    ],
+    [
+      "Thickness",
+      "12–20 µm"
+    ],
+    [
+      "Printing",
+      "Up to 4 colors"
+    ]
+  ],
+  "specs": [
+    [
+      "Material",
+      "HDPE / LDPE with EPI additive (oxo-degradable)"
+    ],
+    [
+      "Bag Size",
+      "9 × 13 in (23 × 33 cm) standard; custom sizes available"
+    ],
+    [
+      "Thickness",
+      "12–20 µm typical, customized to your requirement"
+    ],
+    [
+      "Bags per Roll",
+      "15 / 20 / 30 bags per roll"
+    ],
+    [
+      "Roll Type",
+      "Core or coreless; easy-tear perforation"
+    ],
+    [
+      "Printing",
+      "Up to 4 colors, custom logo and artwork"
+    ],
+    [
+      "Color & Scent",
+      "Any custom color; unscented or scented"
+    ],
+    [
+      "Packaging",
+      "Poly sleeve, window box, flip box, gift carton or bulk carton"
+    ],
+    [
+      "MOQ & Samples",
+      "Factory samples available; bulk MOQ quoted per specification"
+    ]
+  ],
+  "customOptions": [
+    "Custom bag dimensions, thickness and film density",
+    "Custom logo and up to 4-color printing",
+    "Custom colors, core or coreless rolls",
+    "Matching retail box or dispenser combo pack",
+    "Scented or unscented formulations"
+  ],
+  "faq": [
+    [
+      "What is the difference between EPI and compostable bags?",
+      "EPI is a pro-oxidant additive added to conventional polyethylene; it is not certified compostable and does not meet EN 13432 or ASTM D6400. Compostable bags are made from plant-based materials and certified to break down fully in composting conditions."
+    ],
+    [
+      "Why would I choose EPI bags?",
+      "EPI offers a lower unit cost than certified compostable bags while still supporting a degradation-oriented product claim, with full customization of size, print and packaging."
+    ],
+    [
+      "Can I customize printing and packaging?",
+      "Yes. Our factory produces EPI bags to your size, thickness, color, logo print and retail packaging specification."
+    ]
+  ],
+  "related": [
+    {
+      "slug": "biodegradable-poop-bags",
+      "name": "Biodegradable Dog Poop Bags",
+      "category": "Biodegradable",
+      "shortDesc": "Plant-based compostable bags made in our factory with OK compost HOME and DIN CERTCO certification. Leak-proof, custom printed, available on rolls or in retail boxes.",
+      "image": "assets/images/bag-compostable-rolls.jpg",
+      "badge": "Certified Compostable",
+      "featured": true
+    },
+    {
+      "slug": "bag-dispenser",
+      "name": "Portable Bag Dispenser",
+      "category": "Dispensers",
+      "shortDesc": "Capsule-shaped bag dispenser with a solid closed top, matching lanyard and visible stock window. Eight stock colors, custom logo and combo packaging.",
+      "image": "assets/images/dispenser-colors.jpg",
+      "badge": "8 Stock Colors",
+      "featured": true
+    },
+    {
+      "slug": "pe-poop-bags",
+      "name": "PE Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "Classic polyethylene waste bags with strong tear resistance and leak protection, made to your size, thickness, color and print for high-volume programs.",
+      "image": "assets/images/bag-pe-greenrolls.jpg",
+      "badge": "Best Value",
+      "featured": true
+    }
+  ]
+}

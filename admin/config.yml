@@ -1,0 +1,123 @@
+# ============================================================
+# Decap CMS configuration — Rovypet Pet Packaging
+# Edit all website text and product info through a visual form.
+# No code required after initial setup.
+# BEFORE USE: replace the 2 marked values below with your own GitHub repo and OAuth Client ID.
+# The website itself works with zero edits; only this optional CMS backend needs those 2 values.
+# ============================================================
+
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/YOUR_REPO_NAME   # <-- REPLACE 1: your GitHub user/repository, e.g. johndoe/rovypet-site
+  branch: main
+  site_domain: rovypet.com                     # no https://
+  base_url: https://rovypet.com                # your live site URL
+  auth_endpoint: oauth
+  oauth_client_id: YOUR_OAUTH_CLIENT_ID        # <-- REPLACE 2: Client ID from GitHub OAuth App (see README)
+
+# Where uploaded images are saved in your repository
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  # ---------- Site-wide text & contact ----------
+  - name: "site"
+    label: "Site Settings"
+    files:
+      - file: "content/site.json"
+        label: "Site Settings"
+        name: "site"
+        format: "json"
+        fields:
+          - { label: "Brand Name", name: "brandName", widget: "string" }
+          - { label: "Tagline", name: "brandTagline", widget: "string" }
+          - { label: "Hero - Small Heading", name: "heroKicker", widget: "string" }
+          - { label: "Hero - Main Title", name: "heroTitle", widget: "string" }
+          - { label: "Hero - Description", name: "heroText", widget: "text" }
+          - { label: "Hero - Button 1 Text", name: "heroPrimaryCta", widget: "string" }
+          - { label: "Hero - Button 2 Text", name: "heroSecondaryCta", widget: "string" }
+          - { label: "Contact Email (Kevin)", name: "email", widget: "string" }
+          - { label: "Company Name (footer)", name: "footerCompany", widget: "string" }
+          - { label: "Products Section Title", name: "productSectionTitle", widget: "string" }
+          - { label: "Products Section Text", name: "productSectionText", widget: "text" }
+          - { label: "About - Title", name: "aboutTitle", widget: "string" }
+          - { label: "About - Text", name: "aboutText", widget: "text" }
+          - { label: "Stat 1 Number", name: "statYears", widget: "string" }
+          - { label: "Stat 1 Label", name: "statYearsLabel", widget: "string" }
+          - { label: "Stat 2 Number", name: "statClients", widget: "string" }
+          - { label: "Stat 2 Label", name: "statClientsLabel", widget: "string" }
+          - { label: "Stat 3 Number", name: "statCountries", widget: "string" }
+          - { label: "Stat 3 Label", name: "statCountriesLabel", widget: "string" }
+          - { label: "Contact - Title", name: "contactTitle", widget: "string" }
+          - { label: "Contact - Text", name: "contactText", widget: "text" }
+          - { label: "Footer Note", name: "footerNote", widget: "string" }
+
+  # ---------- Homepage product cards ----------
+  - name: "products"
+    label: "Product Cards (Homepage)"
+    file: "content/products.json"
+    format: "json"
+    widget: "list"
+    fields:
+      - { label: "Page Slug (do not change)", name: "slug", widget: "string", hint: "Matches the product detail page filename" }
+      - { label: "Product Name", name: "name", widget: "string" }
+      - { label: "Category", name: "category", widget: "string", hint: "Biodegradable, EPI & PE, Dispensers, Cat Litter" }
+      - { label: "Short Description", name: "shortDesc", widget: "text" }
+      - { label: "Product Image", name: "image", widget: "image", hint: "Upload an image or paste an image URL" }
+      - { label: "Badge (optional)", name: "badge", widget: "string", required: false, hint: "e.g. Main Product, Best Value — leave empty for none" }
+      - { label: "Featured", name: "featured", widget: "boolean", default: true }
+
+  # ---------- Product detail pages ----------
+  - name: "product_details"
+    label: "Product Details"
+    files:
+      - file: "content/product-details/biodegradable-poop-bags.json"
+        label: "Biodegradable Dog Poop Bags"
+        name: "biodegradable"
+        format: "json"
+        fields:
+          - { label: "Intro Paragraph", name: "intro", widget: "text" }
+          - { label: "Quick Facts", name: "quickFacts", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Customization Options", name: "customOptions", widget: "list" }
+          - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }
+      - file: "content/product-details/epi-poop-bags.json"
+        label: "EPI Dog Poop Bags"
+        name: "epi"
+        format: "json"
+        fields:
+          - { label: "Intro Paragraph", name: "intro", widget: "text" }
+          - { label: "Quick Facts", name: "quickFacts", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Customization Options", name: "customOptions", widget: "list" }
+          - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }
+      - file: "content/product-details/pe-poop-bags.json"
+        label: "PE Dog Poop Bags"
+        name: "pe"
+        format: "json"
+        fields:
+          - { label: "Intro Paragraph", name: "intro", widget: "text" }
+          - { label: "Quick Facts", name: "quickFacts", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Customization Options", name: "customOptions", widget: "list" }
+          - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }
+      - file: "content/product-details/bag-dispenser.json"
+        label: "Dog Waste Bag Dispenser"
+        name: "dispenser"
+        format: "json"
+        fields:
+          - { label: "Intro Paragraph", name: "intro", widget: "text" }
+          - { label: "Quick Facts", name: "quickFacts", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Customization Options", name: "customOptions", widget: "list" }
+          - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }
+      - file: "content/product-details/drawstring-cat-litter-bags.json"
+        label: "Drawstring Cat Litter Bags"
+        name: "catlitter"
+        format: "json"
+        fields:
+          - { label: "Intro Paragraph", name: "intro", widget: "text" }
+          - { label: "Quick Facts", name: "quickFacts", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
+          - { label: "Customization Options", name: "customOptions", widget: "list" }
+          - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }

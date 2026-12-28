@@ -1,0 +1,113 @@
+{
+  "intro": "Made in our factory from heavy-duty PE or compostable film, these drawstring cat litter liners feature reinforced easy-tie handles and odor-sealing strength. Custom sizes, thicknesses, colors and retail packaging for cat litter brands and distributors.",
+  "quickFacts": [
+    [
+      "Material",
+      "HDPE / LDPE (compostable option)"
+    ],
+    [
+      "Standard Sizes",
+      "24 × 33 in / 26 × 36 in"
+    ],
+    [
+      "Thickness",
+      "20–35 µm"
+    ],
+    [
+      "Closure",
+      "Reinforced drawstring handles"
+    ]
+  ],
+  "specs": [
+    [
+      "Material",
+      "Heavy-duty HDPE / LDPE; compostable film available on request"
+    ],
+    [
+      "Bag Size",
+      "24 × 33 in (61 × 84 cm), 26 × 36 in (66 × 91 cm) or custom"
+    ],
+    [
+      "Thickness",
+      "20–35 µm, customized to litter weight and handling"
+    ],
+    [
+      "Handles",
+      "Reinforced drawstring, easy-tie, leak-resistant seal"
+    ],
+    [
+      "Color",
+      "Green, black, white or Pantone custom color"
+    ],
+    [
+      "Printing",
+      "Water-based flexo printing, up to 4 colors, custom logo"
+    ],
+    [
+      "Odor Control",
+      "Optional fragrance additive; tight drawstring closure"
+    ],
+    [
+      "Packaging",
+      "Folded individual bags, rolls, poly sleeve or retail box"
+    ],
+    [
+      "MOQ & Samples",
+      "Factory samples available; custom print MOQ quoted per order"
+    ]
+  ],
+  "customOptions": [
+    "Custom bag width, length and gusset for any litter box size",
+    "Custom gauge from standard to extra-heavy-duty",
+    "Pantone-matched colors and custom logo printing",
+    "Compression-folded, rolled or individually folded packing",
+    "Retail box with your barcode, instructions and market labels"
+  ],
+  "faq": [
+    [
+      "What sizes do you recommend?",
+      "24 × 33 in suits standard open litter boxes; 26 × 36 in fits larger or hooded boxes. We can also produce any custom size to match your retail specification."
+    ],
+    [
+      "Are the drawstring handles reinforced?",
+      "Yes. The drawstring channel and handles are reinforced to resist tearing when lifting a full litter bag."
+    ],
+    [
+      "Can you make compostable cat litter bags?",
+      "Yes, a compostable film option is available. Please tell us your target market so we can advise on the applicable certification scope."
+    ],
+    [
+      "Can I order samples first?",
+      "Yes. We recommend testing samples with real litter weight and drawstring pull strength before bulk production."
+    ]
+  ],
+  "related": [
+    {
+      "slug": "biodegradable-poop-bags",
+      "name": "Biodegradable Dog Poop Bags",
+      "category": "Biodegradable",
+      "shortDesc": "Plant-based compostable bags made in our factory with OK compost HOME and DIN CERTCO certification. Leak-proof, custom printed, available on rolls or in retail boxes.",
+      "image": "assets/images/bag-compostable-rolls.jpg",
+      "badge": "Certified Compostable",
+      "featured": true
+    },
+    {
+      "slug": "bag-dispenser",
+      "name": "Portable Bag Dispenser",
+      "category": "Dispensers",
+      "shortDesc": "Capsule-shaped bag dispenser with a solid closed top, matching lanyard and visible stock window. Eight stock colors, custom logo and combo packaging.",
+      "image": "assets/images/dispenser-colors.jpg",
+      "badge": "8 Stock Colors",
+      "featured": true
+    },
+    {
+      "slug": "epi-poop-bags",
+      "name": "EPI Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "HDPE/LDPE bags with EPI additive produced on our standard film lines. An economical custom-printed option for cost-sensitive programs.",
+      "image": "assets/images/bag-epi-colorrolls.jpg",
+      "badge": "",
+      "featured": true
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "intro": "Produced in our factory from plant-based PBAT/PLA and cornstarch blends, these compostable dog poop bags are certified to OK compost HOME (TA8022508837) and DIN CERTCO EN 13432 / ASTM D6400. Thick, leak-proof and printable with your brand artwork, they ship as rolls, retail boxes or dispenser combo sets.",
+  "quickFacts": [
+    [
+      "Material",
+      "Plant-based PBAT / PLA / cornstarch"
+    ],
+    [
+      "Certification",
+      "OK compost HOME & DIN CERTCO"
+    ],
+    [
+      "Standard Size",
+      "9 × 13 in (23 × 33 cm)"
+    ],
+    [
+      "Thickness",
+      "15–20 µm typical"
+    ]
+  ],
+  "specs": [
+    [
+      "Material",
+      "Compostable PBAT / PLA / cornstarch blend, plant-based"
+    ],
+    [
+      "Bag Size",
+      "9 × 13 in (23 × 33 cm) standard; any custom width & length"
+    ],
+    [
+      "Thickness",
+      "15–20 µm typical; certified range up to 55 µm (OK compost HOME) / 61 µm (DIN CERTCO)"
+    ],
+    [
+      "Bags per Roll",
+      "15 / 20 / 30 bags per roll, or custom count"
+    ],
+    [
+      "Roll Type",
+      "Core (1.5 in) or coreless; smooth perforation for easy tearing"
+    ],
+    [
+      "Top Style",
+      "Flat top or wave top; optional drawstring on request"
+    ],
+    [
+      "Printing",
+      "Water-based flexo printing, up to 4 colors, Pantone matching"
+    ],
+    [
+      "Color & Pattern",
+      "Green paw print standard; custom colors & artwork"
+    ],
+    [
+      "Scent",
+      "Unscented standard; lavender / citrus fragrance optional"
+    ],
+    [
+      "Retail Packaging",
+      "Poly sleeve, window box, flip box, drawer box, gift carton, bulk carton"
+    ],
+    [
+      "Certifications",
+      "OK compost HOME TA8022508837; DIN CERTCO 7P1716 / 7P1717 / 9G0514 / 9G0515"
+    ],
+    [
+      "MOQ & Samples",
+      "Factory samples available; custom print MOQ quoted per specification"
+    ]
+  ],
+  "customOptions": [
+    "Custom bag size, thickness and film formulation",
+    "Custom logo, slogan and paw print artwork (water-based ink)",
+    "Pantone-matched bag color and scent options",
+    "Core or coreless rolls, 15 / 20 / 30 bags per roll",
+    "Matching solid-top bag dispenser for combo sets",
+    "Window box, flip box, drawer box or gift carton with barcode"
+  ],
+  "faq": [
+    [
+      "Are these bags certified for home composting?",
+      "Yes. Our compostable range holds TÜV Austria OK compost HOME certificate TA8022508837 (max. 55 µm) and DIN CERTCO Home Compostable registrations 7P1716 / 7P1717 (DIN EN 13432 & ASTM D6400, max. 61 µm). We also hold DIN-Geprüft industrial compostable registrations 9G0514 / 9G0515 (DIN EN 13432 & AS 4736). Certificates are available for buyer verification."
+    ],
+    [
+      "What thickness can be certified?",
+      "OK compost HOME covers up to 55 µm and DIN CERTCO covers up to 61 µm layer thickness for coloured, printed bags. We will confirm the exact certificate scope against your chosen thickness before production."
+    ],
+    [
+      "Can I print my own logo and artwork?",
+      "Yes. Our factory runs water-based flexo printing up to 4 colors with Pantone color matching. Send your AI/PDF artwork and we will prepare a proof before bulk production."
+    ],
+    [
+      "Can I get samples before placing a bulk order?",
+      "Absolutely. We recommend testing pre-production samples — thickness, seal strength, roll fit and print alignment — before confirming a bulk order."
+    ],
+    [
+      "Do the rolls fit standard dispensers?",
+      "Yes. Standard 1.5 in core and coreless rolls fit most dog waste bag dispensers, including our solid-top capsule bag dispenser."
+    ]
+  ],
+  "related": [
+    {
+      "slug": "bag-dispenser",
+      "name": "Portable Bag Dispenser",
+      "category": "Dispensers",
+      "shortDesc": "Capsule-shaped bag dispenser with a solid closed top, matching lanyard and visible stock window. Eight stock colors, custom logo and combo packaging.",
+      "image": "assets/images/dispenser-colors.jpg",
+      "badge": "8 Stock Colors",
+      "featured": true
+    },
+    {
+      "slug": "epi-poop-bags",
+      "name": "EPI Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "HDPE/LDPE bags with EPI additive produced on our standard film lines. An economical custom-printed option for cost-sensitive programs.",
+      "image": "assets/images/bag-epi-colorrolls.jpg",
+      "badge": "",
+      "featured": true
+    },
+    {
+      "slug": "pe-poop-bags",
+      "name": "PE Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "Classic polyethylene waste bags with strong tear resistance and leak protection, made to your size, thickness, color and print for high-volume programs.",
+      "image": "assets/images/bag-pe-greenrolls.jpg",
+      "badge": "Best Value",
+      "featured": true
+    }
+  ]
+}

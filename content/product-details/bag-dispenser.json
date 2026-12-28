@@ -1,0 +1,117 @@
+{
+  "intro": "Our factory produces capsule-shaped poop bag dispensers with a solid closed top (no hollow top cutout), a matching lanyard and a visible stock window. Available in eight stock colors with custom logo printing and matched roll-bag combo sets.",
+  "quickFacts": [
+    [
+      "Material",
+      "Custom material options"
+    ],
+    [
+      "Design",
+      "Solid closed top, capsule shape"
+    ],
+    [
+      "Stock Colors",
+      "8 colors available"
+    ],
+    [
+      "Attachment",
+      "Matching lanyard + clip option"
+    ]
+  ],
+  "specs": [
+    [
+      "Material",
+      "Custom material options (plastic or soft-touch)"
+    ],
+    [
+      "Shape",
+      "Capsule with solid closed top — no hollow top cutout"
+    ],
+    [
+      "Stock Window",
+      "Side window shows remaining bag roll stock"
+    ],
+    [
+      "Attachment",
+      "Matching color lanyard; carabiner / leash clip optional"
+    ],
+    [
+      "Colors",
+      "White, yellow, mint green, lavender, peach, forest green, navy blue, black"
+    ],
+    [
+      "Roll Compatibility",
+      "Fits standard 1.5 in core and coreless poop bag rolls"
+    ],
+    [
+      "Logo Options",
+      "Pad printing, debossed logo or custom color"
+    ],
+    [
+      "Packaging",
+      "Individual polybag, header card, retail box or bag + dispenser combo set"
+    ],
+    [
+      "MOQ & Samples",
+      "Factory samples available; custom color and logo MOQ quoted per order"
+    ]
+  ],
+  "customOptions": [
+    "Custom Pantone color matching for body and lanyard",
+    "Custom logo printing or debossed brand mark",
+    "Matching bag roll + dispenser retail combo packaging",
+    "Optional carabiner clip or waist-belt attachment",
+    "Custom window box, flip box or gift carton"
+  ],
+  "faq": [
+    [
+      "What does 'solid closed top' mean?",
+      "Unlike dispensers with an open or hollow top, our capsule has a fully closed solid top. Bags dispense smoothly from the side opening while the top protects the roll from dirt and prevents bags from falling out."
+    ],
+    [
+      "Can I buy dispensers together with compostable bags?",
+      "Yes. We supply complete retail sets — our certified compostable rolls paired with a color-matched bag dispenser in a custom printed box."
+    ],
+    [
+      "How many colors are in stock?",
+      "Eight stock colors: white, yellow, mint green, lavender, peach, forest green, navy blue and black. Other Pantone colors can be produced for larger runs."
+    ],
+    [
+      "Will it fit standard dog waste bag rolls?",
+      "Yes. It is designed for standard 1.5 in core and coreless rolls, including our 9 × 13 in compostable, EPI and PE bag rolls."
+    ],
+    [
+      "Can you print our logo on the dispenser?",
+      "Yes. We offer pad printing and debossed logo options. Send your vector artwork and we will prepare a sample for approval."
+    ]
+  ],
+  "related": [
+    {
+      "slug": "biodegradable-poop-bags",
+      "name": "Biodegradable Dog Poop Bags",
+      "category": "Biodegradable",
+      "shortDesc": "Plant-based compostable bags made in our factory with OK compost HOME and DIN CERTCO certification. Leak-proof, custom printed, available on rolls or in retail boxes.",
+      "image": "assets/images/bag-compostable-rolls.jpg",
+      "badge": "Certified Compostable",
+      "featured": true
+    },
+    {
+      "slug": "epi-poop-bags",
+      "name": "EPI Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "HDPE/LDPE bags with EPI additive produced on our standard film lines. An economical custom-printed option for cost-sensitive programs.",
+      "image": "assets/images/bag-epi-colorrolls.jpg",
+      "badge": "",
+      "featured": true
+    },
+    {
+      "slug": "pe-poop-bags",
+      "name": "PE Dog Poop Bags",
+      "category": "EPI & PE",
+      "shortDesc": "Classic polyethylene waste bags with strong tear resistance and leak protection, made to your size, thickness, color and print for high-volume programs.",
+      "image": "assets/images/bag-pe-greenrolls.jpg",
+      "badge": "Best Value",
+      "featured": true
+    }
+  ]
+}
