@@ -12,7 +12,7 @@ backend:
   site_domain: rovypet.com                     # no https://
   base_url: https://cms.rovypet.com
   auth_endpoint: /auth
-  oauth_client_id: Ov2311ForPxtXMGGnWL
+  oauth_client_id: Ov231iXlHemeoh5H3yt
 
 # Where uploaded images are saved in your repository
 media_folder: "images/uploads"
