@@ -1,14 +1,13 @@
 # ============================================================
-# Decap CMS configuration — Rovypet Pet Packaging
+# Decap CMS configuration — Rovy Pet Products
 # Edit all website text and product info through a visual form.
 # No code required after initial setup.
-# BEFORE USE: replace the 2 marked values below with your own GitHub repo and OAuth Client ID.
-# The website itself works with zero edits; only this optional CMS backend needs those 2 values.
+# OAuth proxy and Client ID are filled in below; upload this file to GitHub to activate the CMS.
 # ============================================================
 
 backend:
   name: github
-  repo: kerwinxu-start/rovypet-site
+  repo: kerwinxu-start/rovypet-site            # GitHub user/repository
   branch: main
   site_domain: rovypet.com                     # no https://
   base_url: https://rovypet-cms-oauth.kerwinxwg.workers.dev
@@ -55,17 +54,23 @@ collections:
   # ---------- Homepage product cards ----------
   - name: "products"
     label: "Product Cards (Homepage)"
-    file: "content/products.json"
-    format: "json"
-    widget: "list"
-    fields:
-      - { label: "Page Slug (do not change)", name: "slug", widget: "string", hint: "Matches the product detail page filename" }
-      - { label: "Product Name", name: "name", widget: "string" }
-      - { label: "Category", name: "category", widget: "string", hint: "Biodegradable, EPI & PE, Dispensers, Cat Litter" }
-      - { label: "Short Description", name: "shortDesc", widget: "text" }
-      - { label: "Product Image", name: "image", widget: "image", hint: "Upload an image or paste an image URL" }
-      - { label: "Badge (optional)", name: "badge", widget: "string", required: false, hint: "e.g. Main Product, Best Value — leave empty for none" }
-      - { label: "Featured", name: "featured", widget: "boolean", default: true }
+    files:
+      - file: "content/products.json"
+        label: "Product Cards"
+        name: "product_cards"
+        format: "json"
+        fields:
+          - label: "Product Cards"
+            name: "products"
+            widget: "list"
+            fields:
+              - { label: "Page Slug (do not change)", name: "slug", widget: "string", hint: "Matches the product detail page filename" }
+              - { label: "Product Name", name: "name", widget: "string" }
+              - { label: "Category", name: "category", widget: "string", hint: "Biodegradable, EPI & PE, Dispensers, Cat Litter" }
+              - { label: "Short Description", name: "shortDesc", widget: "text" }
+              - { label: "Product Image", name: "image", widget: "image", hint: "Upload an image or paste an image URL" }
+              - { label: "Badge (optional)", name: "badge", widget: "string", required: false, hint: "e.g. Main Product, Best Value — leave empty for none" }
+              - { label: "Featured", name: "featured", widget: "boolean", default: true }
 
   # ---------- Product detail pages ----------
   - name: "product_details"
