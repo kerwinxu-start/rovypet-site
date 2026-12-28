@@ -10,7 +10,7 @@ backend:
   repo: kerwinxu-start/rovypet-site            # GitHub user/repository
   branch: main
   site_domain: rovypet.com                     # no https://
-  base_url: https://rovypet-cms-oauth.kerwinxwg.workers.dev
+  base_url: https://cms.rovypet.com
   auth_endpoint: /auth
   oauth_client_id: Ov2311ForPxtXMGGnWL
 
