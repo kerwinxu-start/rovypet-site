@@ -162,3 +162,36 @@ async function init() {
 }
 
 document.addEventListener("DOMContentLoaded", init);
+// ===== Cross-page hash alignment =====
+(function () {
+  let done = false;
+  let userMoved = false;
+  function align() {
+    if (done || userMoved) return;
+    const hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    let target = null;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) {}
+    if (!target) return;
+    const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 92);
+    const prev = document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior = "auto";
+    window.scrollTo(0, top);
+    document.documentElement.style.scrollBehavior = prev;
+  }
+  ["wheel", "touchstart", "keydown"].forEach(function (ev) {
+    window.addEventListener(ev, function () { userMoved = true; done = true; }, { once: true, passive: true });
+  });
+  const grid = document.getElementById("productGrid");
+  if (grid && window.MutationObserver) {
+    const mo = new window.MutationObserver(function () {
+      if (grid.children.length) { align(); mo.disconnect(); }
+    });
+    mo.observe(grid, { childList: true });
+  }
+  window.addEventListener("load", function () {
+    align();
+    setTimeout(function () { align(); done = true; }, 600);
+  });
+})();
+
