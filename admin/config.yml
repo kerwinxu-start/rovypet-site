@@ -1,14 +1,15 @@
 # ============================================================
-# Decap CMS configuration — Rovy Pet Products
+# Sveltia CMS configuration — Rovy Pet Products
 # Edit all website text and product info through a visual form.
-# No code required after initial setup.
-# OAuth proxy and Client ID are filled in below; upload this file to GitHub to activate the CMS.
+# Sign in with a GitHub fine-grained Personal Access Token (no OAuth App required).
+# Token permissions: Contents = Read and write; Pull requests = Read and write.
 # ============================================================
 
 backend:
   name: github
   repo: kerwinxu-start/rovypet-site            # GitHub user/repository
   branch: main
+
 # Where uploaded images are saved in your repository
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
@@ -30,7 +31,8 @@ collections:
           - { label: "Hero - Description", name: "heroText", widget: "text" }
           - { label: "Hero - Button 1 Text", name: "heroPrimaryCta", widget: "string" }
           - { label: "Hero - Button 2 Text", name: "heroSecondaryCta", widget: "string" }
-          - { label: "Contact Email (Kevin)", name: "email", widget: "string" }
+          - { label: "Contact Email 1 (Daniel)", name: "email", widget: "string" }
+          - { label: "Contact Email 2 (Kerwin)", name: "email2", widget: "string" }
           - { label: "Company Name (footer)", name: "footerCompany", widget: "string" }
           - { label: "Products Section Title", name: "productSectionTitle", widget: "string" }
           - { label: "Products Section Text", name: "productSectionText", widget: "text" }
@@ -121,3 +123,24 @@ collections:
           - { label: "Specification Table", name: "specs", widget: "list", fields: [{ label: "Label", name: "label", widget: "string" }, { label: "Value", name: "value", widget: "string" }] }
           - { label: "Customization Options", name: "customOptions", widget: "list" }
           - { label: "FAQ", name: "faq", widget: "list", fields: [{ label: "Question", name: "q", widget: "string" }, { label: "Answer", name: "a", widget: "text" }] }
+
+  # ---------- Blog articles ----------
+  - name: "blog"
+    label: "Blog Articles"
+    files:
+      - file: "content/blog/posts.json"
+        label: "Articles"
+        name: "posts"
+        format: "json"
+        fields:
+          - label: "Articles"
+            name: "posts"
+            widget: "list"
+            fields:
+              - { label: "Slug (URL name, lowercase with hyphens)", name: "slug", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+              - { label: "Category", name: "category", widget: "string" }
+              - { label: "Publish Date", name: "date", widget: "datetime" }
+              - { label: "Cover Image", name: "image", widget: "image" }
+              - { label: "Article Body (Markdown)", name: "body", widget: "markdown" }
