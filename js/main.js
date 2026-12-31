@@ -16,7 +16,8 @@ const FALLBACK_SITE = {
   heroText: "We manufacture certified home & industrial compostable pet waste bags and solid-top bag dispensers in our factory. Custom logo printing, retail packaging and flexible MOQs — directly from our production line to your brand.",
   heroPrimaryCta: "View Products",
   heroSecondaryCta: "Custom Label",
-  email: "kevin@rovypet.com",
+  email: "daniel@rovypet.com",
+  email2: "kerwin@rovypet.com",
   productSectionTitle: "Our Product Range",
   productSectionText: "Five manufacture-to-order lines from our factory: certified compostable bags, EPI and PE bags, bag dispensers and drawstring cat litter liners.",
   aboutTitle: "Our Factory",
@@ -28,7 +29,7 @@ const FALLBACK_SITE = {
   statCountries: "24h",
   statCountriesLabel: "Typical Quote Reply",
   contactTitle: "Start Your Custom Order",
-  contactText: "Send Kevin your size, material, quantity and artwork. He replies within 24 hours and can arrange factory samples before bulk production.",
+  contactText: "Send Daniel or Kerwin your size, material, quantity and artwork. They reply within 24 hours and can arrange factory samples before bulk production.",
   footerNote: "RovyPet | Biodegradable Pet Poop Bags & Portable Dispensers — Made in Our Factory",
   footerCompany: "Rovy Pet Products"
 };
@@ -58,16 +59,21 @@ function applySite(site) {
   });
   /* Note: <title> is intentionally left static for SEO — never overwritten by JS */
 
-  if (site.email) {
-    const emailLink = document.getElementById("emailLink");
-    const contactFloat = document.getElementById("contactFloat");
-    if (emailLink) {
-      emailLink.href = "mailto:" + site.email;
-      const label = document.getElementById("emailText");
-      if (label) label.textContent = site.email;
-    }
-    if (contactFloat) contactFloat.href = "mailto:" + site.email;
+  const emails = [site.email, site.email2].filter(Boolean);
+  const allRecipients = emails.join(",");
+  const wrap = document.getElementById("contactMethods");
+  if (wrap && emails.length) {
+    wrap.innerHTML = emails.map((email) => {
+      const name = email.split("@")[0].replace(/^./, (c) => c.toUpperCase());
+      return `<a class="contact-method" href="mailto:${escapeAttr(email)}">`
+        + `<span class="method-icon">@</span>`
+        + `<span><small>Direct Contact — ${escapeHtml(name)}</small><strong>${escapeHtml(email)}</strong></span></a>`;
+    }).join("");
   }
+  const contactFloat = document.getElementById("contactFloat");
+  if (contactFloat && allRecipients) contactFloat.href = "mailto:" + allRecipients;
+  const footerMails = document.getElementById("footerMails");
+  if (footerMails && emails.length) footerMails.textContent = "Contact: " + emails.join(" · ");
 }
 
 function renderProducts(products) {
@@ -92,7 +98,7 @@ function renderProducts(products) {
           <div class="product-cat">${escapeHtml(p.category || "Product")}</div>
           <h3 class="product-name">${escapeHtml(p.name)}</h3>
           <p class="product-desc">${escapeHtml(p.shortDesc || "")}</p>
-          <a href="products/${encodeURIComponent(p.slug || "")}.html" class="product-action">View details <span>→</span></a>
+          <a href="/products/${encodeURIComponent(p.slug || "")}" class="product-action">View details <span>→</span></a>
         </div>
       </article>`).join("");
 
@@ -125,11 +131,11 @@ function initUI() {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const data = new FormData(form);
-      const email = state.site?.email || FALLBACK_SITE.email;
+      const recipients = [state.site?.email || FALLBACK_SITE.email, state.site?.email2 || FALLBACK_SITE.email2].filter(Boolean).join(",");
       const name = data.get("name") || "";
       const subject = data.get("subject") || "Website inquiry";
       const body = `${data.get("message") || ""}\n\n---\nFrom: ${name}\nEmail: ${data.get("email") || ""}`;
-      window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:${recipients}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 
