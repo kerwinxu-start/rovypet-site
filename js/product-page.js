@@ -51,7 +51,7 @@ function renderDetail(d) {
           <div class="product-cat">${esc(r.category)}</div>
           <h3 class="product-name">${esc(r.name)}</h3>
           <p class="product-desc">${esc(r.shortDesc)}</p>
-          <a href="${esc(r.slug)}.html" class="product-action">View details <span>→</span></a>
+          <a href="/products/${esc(r.slug)}" class="product-action">View details <span>→</span></a>
         </div>
       </article>`).join("");
   }
@@ -63,14 +63,23 @@ function applySite(site) {
     const key = el.getAttribute("data-site");
     if (site[key]) el.textContent = site[key];
   });
-  if (site.email) {
-    ["emailLink", "contactLink", "contactFloat"].forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) el.href = "mailto:" + site.email;
-    });
-    const text = document.getElementById("emailText");
-    if (text) text.textContent = site.email;
+  const emails = [site.email, site.email2].filter(Boolean);
+  const allRecipients = emails.join(",");
+  const wrap = document.getElementById("contactMethods");
+  if (wrap && emails.length) {
+    wrap.innerHTML = emails.map((email) => {
+      const name = email.split("@")[0].replace(/^./, (c) => c.toUpperCase());
+      return `<a class="contact-method" href="mailto:${esc(email)}">`
+        + `<span class="method-icon">@</span>`
+        + `<span><small>Direct Contact — ${esc(name)}</small><strong>${esc(email)}</strong></span></a>`;
+    }).join("");
   }
+  ["contactLink", "contactFloat"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el && allRecipients) el.href = "mailto:" + allRecipients;
+  });
+  const footerMails = document.getElementById("footerMails");
+  if (footerMails && emails.length) footerMails.textContent = "Contact: " + emails.join(" · ");
 }
 
 function initGallery() {
